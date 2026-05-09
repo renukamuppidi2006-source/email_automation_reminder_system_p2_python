@@ -1,0 +1,48 @@
+<html>
+
+<body style="font-family: Arial; background-color:#f4f4f4; padding:20px;">
+
+<div style="
+background:white;
+padding:30px;
+border-radius:10px;
+max-width:600px;
+margin:auto;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+">
+
+<h2 style="color:#2E86C1;">
+📢 Reminder Notification
+</h2>
+
+<p>Hello <b>{name}</b>,</p>
+
+<p>
+This is a reminder regarding:
+</p>
+
+<div style="
+background:#EBF5FB;
+padding:15px;
+border-left:5px solid #2E86C1;
+margin:20px 0;
+">
+<b>{subject}</b>
+</div>
+
+<p>
+Please complete the task on time.
+</p>
+
+<hr>
+
+<p style="font-size:12px;color:gray;">
+This email was generated automatically by the
+Email Automation System.
+</p>
+
+</div>
+
+</body>
+
+</html>
